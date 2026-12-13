@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-12-07",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "label": ""
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "label": ""
-    },
-    {
       "date": "2025-12-14",
       "level": 0,
       "label": ""
@@ -1854,9 +1819,14 @@
       "date": "2026-12-12",
       "level": 2,
       "label": ""
+    },
+    {
+      "date": "2026-12-13",
+      "level": 1,
+      "label": ""
     }
   ],
-  "current_streak": 10,
+  "current_streak": 11,
   "longest_streak": 105,
   "busiest_day": "Tue"
 }
