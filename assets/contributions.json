@@ -1827,11 +1827,21 @@
     },
     {
       "date": "2026-12-14",
+      "level": 1,
+      "label": ""
+    },
+    {
+      "date": "2026-12-15",
+      "level": 0,
+      "label": ""
+    },
+    {
+      "date": "2026-12-16",
       "level": 0,
       "label": ""
     }
   ],
   "current_streak": 0,
   "longest_streak": 105,
-  "busiest_day": "Tue"
+  "busiest_day": "Mon"
 }
